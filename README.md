@@ -91,6 +91,8 @@ Beim ersten Start legt die Anwendung den Praxis-Benutzer aus `PRAXIS_EMAIL` und 
 
 ### Tests
 
+130 automatisierte Tests: 92 im Backend (JUnit 5, Mockito, MockMvc, Spring Security Test, Testcontainers) und 38 im Frontend (Vitest).
+
 ```bash
 cd backend
 ./mvnw test
@@ -121,11 +123,6 @@ npm test -- --watch=false
 | GET | `/api/termine/{id}` | ein Termin | angemeldet | 200, 401, 403, 404 |
 | POST | `/api/termine/{id}/stornieren` | Termin stornieren | angemeldet | 200, 401, 403, 404, 409 |
 
-## Fortschritt
+## Entstehung
 
-- [x] Projekt-Setup: Spring Boot, PostgreSQL mit Docker Compose, Flyway
-- [x] Ärzte verwalten (CRUD) mit Validierung, Fehlerbehandlung, Swagger und Tests
-- [x] Login mit JWT und Rollen (Praxis, Patient)
-- [x] Termine buchen und stornieren, inkl. Schutz vor Doppelbuchungen
-- [x] Angular-Frontend
-- [x] GitHub Actions (automatische Tests)
+Entstanden mit KI-Unterstützung (Claude Code). Fachmodell, Architektur, Geschäftsregeln und die Prüfung jeder Ausgabe liegen bei mir; die Code-Regeln stammen aus den Lehren meines IHK-Abschlussprojekts. Die Abläufe habe ich selbst im Browser geprüft, als Praxis und als Patient, auch die Fehlerfälle 400 und 409.
